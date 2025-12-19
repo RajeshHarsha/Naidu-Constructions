@@ -1,0 +1,127 @@
+.whychooseNaidu-section {
+  background: #fff;
+  padding: 0 0 60px 0;
+}
+
+.whychooseNaidu-banner {
+  background: rgb(255, 107, 0);
+  color: #232323;
+  text-align: center;
+  padding: 38px 0 26px 0;
+} 
+.whychooseNaidu-banner h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+  letter-spacing: 1.2px;
+}
+.whychooseNaidu-btn {
+  background: #232323;
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 3px;
+  transition: background 0.2s;
+}
+.whychooseNaidu-btn:hover {
+  background: rgb(255, 107, 0);
+  color: #fff;
+}
+
+.whychooseNaidu-header {
+  margin: 40px 0 20px 0;
+}
+.whychooseNaidu-title {
+  color: #232323;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+.whychooseNaidu-title-underline {
+  width: 70px;
+  height: 3px;
+  background: rgb(255, 107, 0);
+  margin: 10px auto 12px auto;
+  border-radius: 2px;
+}
+.whychooseNaidu-desc {
+  color: #232323;
+  font-size: 1.07rem;
+  margin-bottom: 0;
+}
+
+.whychooseNaidu-feature-row {
+  margin-top: 18px;
+}
+.whychooseNaidu-feature-col {
+  margin-bottom: 28px;
+}
+.whychooseNaidu-feature {
+  background: #fafbfc;
+  border-radius: 8px;
+  padding: 22px 16px 18px 16px;
+  text-align: center;
+  height: 100%;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.whychooseNaidu-feature-icon {
+  color: rgb(255, 107, 0);
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+.whychooseNaidu-feature-title {
+  color: #232323;
+  font-size: 1.08rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.whychooseNaidu-feature-desc {
+  color: #6b6b6b;
+  font-size: 0.98rem;
+  margin-bottom: 0;
+}
+
+.whychooseNaidu-extra {
+  margin-top: 32px;
+  font-size: 1.01rem;
+  color: #232323;
+}
+.whychooseNaidu-extra ul {
+  padding-left: 18px;
+}
+.whychooseNaidu-extra li {
+  margin-bottom: 7px;
+}
+.whychooseNaidu-readless {
+  color: #232323;
+  font-size: 0.97rem;
+  font-weight: 600;
+  text-align: right;
+  margin-top: 18px;
+  cursor: pointer;
+}
+
+@media (max-width: 991.98px) {
+  .whychooseNaidu-title {
+    font-size: 1.3rem;
+  }
+  .whychooseNaidu-feature-icon {
+    font-size: 1.3rem;
+  }
+}
+@media (max-width: 767.98px) {
+  .whychooseNaidu-banner {
+    padding: 20px 0 12px 0;
+  }
+  .whychooseNaidu-title {
+    font-size: 1.1rem;
+  }
+  .whychooseNaidu-feature {
+    padding: 12px 4px 10px 4px;
+  }
+}

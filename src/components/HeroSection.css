@@ -1,0 +1,536 @@
+/* Hero Section with Side Image */
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 80vh; /* Reduced from 100vh */
+  display: flex;
+  align-items: center;
+  color: #333;
+  padding: 60px 0; /* Reduced padding */
+  overflow: hidden;
+}
+
+.hero-bg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.hero-bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(8px);
+  opacity: 0.15; /* Reduced from 0.2 */
+}
+
+.hero-container {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  padding: 1rem; /* Reduced padding */
+}
+
+.hero-content {
+  width: 100%;
+  padding: 1.5rem;
+  max-width: 100%;
+  margin: 0;
+  background: rgba(255, 255, 255, 0.15); /* Semi-transparent white */
+  backdrop-filter: blur(10px); /* Blur effect */
+  border-radius: 12px; /* Rounded corners */
+  border: 1px solid rgba(255, 255, 255, 0.2); /* Subtle border */
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 992px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+}
+
+.highlight {
+  color: #ff6b00;
+  position: relative;
+  display: inline-block;
+  padding: 0 5px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-top: 2.5rem;
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  .hero-buttons {
+    flex-direction: row;
+    max-width: 100%;
+  }
+  
+  .price-tag-container,
+  .consultation-btn-container {
+    flex: 1;
+  }
+}
+
+.price-tag-container {
+  width: 100%;
+}
+
+.price-tag {
+  display: block;
+  width: 100%;
+  background: #ff6b00;
+  color: white;
+  padding: 0.5rem 1.25rem; /* Further reduced padding */
+  border: none;
+  border-radius: 50px;
+  font-weight: 600; /* Slightly lighter */
+  font-size: 0.9rem; /* Smaller font */
+  text-transform: uppercase;
+  letter-spacing: 0.25px; /* Tighter letter spacing */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.price-tag:hover {
+  background: #e05d00;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.consultation-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  color: #333;
+  padding: 0.5rem 1.25rem; /* Further reduced padding */
+  border: 1.5px solid rgba(255, 255, 255, 0.8); /* Lighter border */
+  border-radius: 50px;
+  font-weight: 500; /* Slightly lighter */
+  font-size: 0.9rem; /* Smaller font */
+  text-transform: uppercase;
+  letter-spacing: 0.25px; /* Tighter letter spacing */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.consultation-btn:hover {
+  background: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  color: #333;
+}
+
+/* Tablet and Desktop Styles */
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+  
+  .hero-content {
+    padding: 3rem 2rem;
+    max-width: 700px;
+  }
+  
+  .hero-buttons {
+    flex-direction: row;
+    max-width: 100%;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  
+  .price-tag {
+    width: auto;
+    min-width: 250px;
+  }
+  
+  .consultation-btn {
+    width: auto;
+    min-width: 250px;
+  }
+}
+
+/* Large Desktop */
+@media (min-width: 1200px) {
+  .hero-title {
+    font-size: 4rem;
+  }
+  
+  .hero-content {
+    padding: 4rem 3rem;
+    max-width: 800px;
+  }
+}
+
+.quote-header .modal-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.quote-header .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+    opacity: 0.9;
+    margin: 0;
+    padding: 0.5rem;
+}
+
+.modal-body {
+    padding: 2rem;
+}
+
+.quote-form .form-label {
+    font-weight: 500;
+    color: #495057;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.quote-form .form-control,
+.quote-form .form-select {
+    padding: 0.75rem 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    height: auto;
+}
+
+.quote-form .form-control:focus,
+.quote-form .form-select:focus {
+    border-color: #ff6b00;
+    box-shadow: 0 0 0 0.2rem rgb(249, 111, 13);
+}
+
+.quote-form textarea.form-control {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.submit-quote-btn {
+    background-color: #ff6b00;
+    border: none;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    margin-top: 0.5rem;
+    transition: all 0.3s ease;
+    width: 100%;
+    font-size: 0.95rem;
+}
+
+.submit-quote-btn:hover {
+    background-color: #e05d00;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+}
+
+/* Quote Form Modal */
+.quote-modal .modal-dialog {
+  max-width: 500px;
+  margin: 1.75rem auto;
+}
+
+.quote-modal .modal-content {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.quote-form-container {
+  padding: 2.5rem;
+  position: relative;
+  background: white;
+}
+
+.quote-form-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.quote-form-header h3 {
+  color: #2c3e50;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  font-size: 1.75rem;
+}
+
+.quote-form-header p {
+  color: #7f8c8d;
+  margin-bottom: 0;
+  font-size: 0.95rem;
+}
+
+.quote-form .form-control,
+.quote-form .form-select {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.quote-form .form-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%236c757d' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 16px 12px;
+  padding-right: 2.5rem;
+}
+
+.quote-form .form-control:focus,
+.quote-form .form-select:focus {
+  border-color: #ff6b00;
+  box-shadow: 0 0 0 0.25rem rgba(255, 107, 0, 0.25);
+}
+
+.quote-form .submit-btn {
+  background-color: #ff6b00;
+  border: none;
+  padding: 0.75rem;
+  font-weight: 600;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 8px;
+  transition: all 0.2s;
+  color: white;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.quote-form .submit-btn:hover {
+  background-color: #e65c00;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 107, 0, 0.3);
+}
+
+.quote-form .submit-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Responsive adjustments for quote form */
+@media (max-width: 575.98px) {
+  .quote-form-container {
+    padding: 1.75rem 1.25rem;
+  }
+  
+  .quote-form-header h3 {
+    font-size: 1.5rem;
+  }
+  
+  .quote-form .submit-btn {
+    padding: 0.65rem;
+  }
+}
+
+/* Consultation Form Modal */
+.consultation-modal .modal-dialog {
+  max-width: 500px;
+  margin: 1.75rem auto;
+}
+
+.consultation-modal .modal-content {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.consultation-form-container {
+  padding: 2.5rem;
+  position: relative;
+  background: white;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #666;
+  cursor: pointer;
+  padding: 0.25rem;
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.close-btn:hover {
+  color: #333;
+}
+
+.consultation-form-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.consultation-form-header h3 {
+  color: #2c3e50;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  font-size: 1.75rem;
+}
+
+.consultation-form-header p {
+  color: #7f8c8d;
+  margin-bottom: 0;
+  font-size: 0.95rem;
+}
+
+.consultation-form .form-control {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  font-size: 0.95rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.consultation-form .form-control:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+}
+
+.consultation-form textarea.form-control {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.submit-btn {
+  background-color: #ff6b00;
+  border: none;
+  padding: 0.75rem;
+  font-weight: 600;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 8px;
+  transition: background-color 0.2s, transform 0.1s;
+  color: white;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.submit-btn:hover {
+  background-color: #e65c00;
+  transform: translateY(-1px);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+/* Responsive adjustments */
+@media (max-width: 575.98px) {
+  .modal-body {
+    padding: 1.5rem 1rem;
+  }
+  
+  .quote-header {
+    padding: 1rem 1.25rem;
+  }
+  
+  .quote-header .modal-title {
+    font-size: 1.25rem;
+  }
+  
+  .consultation-form-container {
+    padding: 1.75rem 1.25rem;
+  }
+  
+  .consultation-form-header h3 {
+    font-size: 1.5rem;
+  }
+  
+  .submit-btn {
+    padding: 0.65rem;
+  }
+}
+
+/* Consultation Box Styling */
+.consultation-box {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-side-image {
+  width: 450px;
+  height: 600px;
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  border-radius: 170px;
+}
+
+/* Responsive Styles */
+@media (max-width: 991.98px) {
+  .hero-section {
+    min-height: auto;
+    padding: 60px 0;
+  }
+  
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .consultation-box {
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .profile-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .profile-image {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+  
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+}

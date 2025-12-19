@@ -1,0 +1,177 @@
+.emonitoring-section {
+  background: #fff;
+  padding: 60px 0 50px 0;
+}
+.emonitoring-title {
+  color: #232323;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 0;
+}
+.emonitoring-title-underline {
+  width: 70px;
+  height: 3px;
+  background: rgb(255, 107, 0);
+  margin: 10px auto 18px auto;
+  border-radius: 2px;
+}
+.emonitoring-btn {
+  background: rgb(255, 107, 0);
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  font-size: 1.08rem;
+  font-weight: 600;
+  border-radius: 3px;
+  margin-bottom: 32px;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+.emonitoring-btn:hover {
+  background: #232323;
+  color: #fff;
+}
+.emonitoring-card-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px;
+  margin-top: 32px;
+}
+.emonitoring-card {
+  background: #fff;
+  border: 2px solid #eee;
+  border-radius: 7px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  width: 220px;
+  min-height: 265px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px 20px 16px;
+  position: relative;
+  transition: box-shadow 0.2s, border 0.2s;
+}
+.emonitoring-card:hover {
+  border: 2px solid rgb(255, 107, 0);
+  box-shadow: 0 4px 16px rgba(255,107,0,0.10);
+}
+.emonitoring-card-icon {
+  font-size: 2.8rem;
+  color: rgb(255, 107, 0);
+  margin-bottom: 8px;
+}
+.emonitoring-card-title {
+  font-size: 1.13rem;
+  font-weight: 600;
+  color: #232323;
+  margin-bottom: 6px;
+  margin-top: 2px;
+}
+.emonitoring-card-underline {
+  width: 46px;
+  height: 3px;
+  background: rgb(255, 107, 0);
+  margin: 0 auto 11px auto;
+  border-radius: 2px;
+}
+.emonitoring-card-desc {
+  font-size: 0.98rem;
+  color: #232323;
+  margin-bottom: 18px;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.emonitoring-card-btn {
+  background: rgb(255, 107, 0);
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  padding: 7px 22px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: auto;
+  transition: background 0.2s;
+}
+.emonitoring-card-btn:hover {
+  background: #232323;
+  color: #fff;
+}
+@media (max-width: 1100px) {
+  .emonitoring-card-row {
+    gap: 18px;
+  }
+  .emonitoring-card {
+    width: 46vw;
+    min-width: 170px;
+    max-width: 340px;
+    margin-bottom: 20px;
+  }
+}
+@media (max-width: 700px) {
+  .emonitoring-card-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+  .emonitoring-card {
+    width: 92vw;
+    min-width: 0;
+    padding: 18px 8px 16px 8px;
+  }
+}
+
+.emonitoring-feature-icon {
+  font-size: 2rem;
+  color: rgb(255, 107, 0);
+  margin-bottom: 4px;
+}
+.emonitoring-feature-label {
+  color: #232323;
+  font-size: 1.01rem;
+  font-weight: 500;
+}
+/* Position features around the circle */
+.emonitoring-feature-1 { left: 0; top: 55px; }
+.emonitoring-feature-2 { left: 15px; top: 145px; }
+.emonitoring-feature-3 { left: 40px; top: 240px; }
+.emonitoring-feature-4 { left: 100px; top: 330px; }
+.emonitoring-feature-5 { right: 0; top: 55px; }
+.emonitoring-feature-6 { right: 15px; top: 145px; }
+.emonitoring-feature-7 { right: 40px; top: 240px; }
+.emonitoring-feature-8 { right: 100px; top: 330px; }
+
+@media (max-width: 600px) {
+  .emonitoring-diagram {
+    width: 280px;
+    height: 280px;
+  }
+  .emonitoring-center-icon {
+    width: 70px;
+    height: 70px;
+    font-size: 1.5rem;
+  }
+  .emonitoring-feature {
+    width: 80px;
+    font-size: 0.8rem;
+  }
+  .emonitoring-feature-icon {
+    font-size: 1.2rem;
+  }
+  .emonitoring-feature-label {
+    font-size: 0.85rem;
+  }
+  .emonitoring-feature-1 { left: 0; top: 20px; }
+  .emonitoring-feature-2 { left: 5px; top: 70px; }
+  .emonitoring-feature-3 { left: 12px; top: 140px; }
+  .emonitoring-feature-4 { left: 35px; top: 200px; }
+  .emonitoring-feature-5 { right: 0; top: 20px; }
+  .emonitoring-feature-6 { right: 5px; top: 70px; }
+  .emonitoring-feature-7 { right: 12px; top: 140px; }
+  .emonitoring-feature-8 { right: 35px; top: 200px; }
+}
